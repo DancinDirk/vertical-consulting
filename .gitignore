@@ -1,0 +1,4 @@
+.DS_Store
+# Source material, not part of the public site
+*.pdf
+Screenshot*
